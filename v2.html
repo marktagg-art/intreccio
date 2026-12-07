@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entangled Vectors II</title>
+  <meta name="description" content="Variation two: entanglement, blueshift and strange loops.">
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000c2e; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+    /* A quiet, permanent key legend: small gold monospace, low opacity. */
+    #hint {
+      position: fixed; left: 16px; bottom: 14px; color: #C9A227;
+      font: 10px/1.4 ui-monospace, Menlo, monospace; letter-spacing: 0.08em;
+      text-transform: lowercase; opacity: 0.55; transition: opacity 1.2s;
+      text-shadow: 0 0 4px #000c2e, 0 0 10px #000c2e; /* keeps it legible over bright blue */
+      pointer-events: none; user-select: none;
+    }
+    #hint.hidden { opacity: 0; }
+    #hint b { font-weight: normal; opacity: 1; }
+    #hint span { opacity: 0.6; }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <div id="hint"><b>space</b> <span>pause</span> · <b>r</b> <span>reseed</span> · <b>e</b> <span>echoes</span> · <b>s</b> <span>save png</span> · <b>h</b> <span>hide this</span></div>
+  <script src="v2.js"></script>
+</body>
+</html>

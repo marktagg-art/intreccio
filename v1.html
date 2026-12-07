@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entangled Vectors</title>
+  <meta name="description" content="A mirrored generative array built from hand-drawn units.">
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #000c2e; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+    #hint {
+      position: fixed; left: 16px; bottom: 14px;
+      font: 12px/1.4 ui-monospace, Menlo, monospace; letter-spacing: 0.04em;
+      opacity: 0.6; transition: opacity 1.2s; pointer-events: none;
+    }
+    #hint.hidden { opacity: 0; }
+  </style>
+</head>
+<body>
+  <canvas id="stage"></canvas>
+  <div id="hint">space pause · r reseed · s save png · h hide</div>
+  <script src="v1.js"></script>
+</body>
+</html>
